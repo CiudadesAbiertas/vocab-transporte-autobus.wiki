@@ -1,6 +1,6 @@
-#  Especificación
+##  Especificación
 
-## Casos de Uso e Historias de Usuario
+### Casos de Uso e Historias de Usuario
 * [Caso de uso 1: el autobús como medio de
   transporte](https://github.com/CiudadesAbiertas/vocab-autobus/wiki/Caso-de-uso-1-autobus-como-medio-de-transporte)
 
@@ -14,14 +14,14 @@
 * Preguntas de Competencia
 
 ***
-# Implementación
+## Implementación
 * Modelo Conceptual
 * Ontología (OWL)
 
 ***
-# Mantenimiento
+## Mantenimiento
 * [Gestión de Issues](https://github.com/CiudadesAbiertas/vocab-autobus/wiki/gestion-issues)
 
 ***
-# Glosario
+## Glosario
 
