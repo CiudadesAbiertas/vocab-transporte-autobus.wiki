@@ -18,7 +18,7 @@ En esta sección se recopilan las Historias de Usuario generadas a partir de los
   HU10  | 2  |    La empresa de transportes quiere informar de una incidencia que va a ocurrir en el servicio para que se puedan plantear rutas alternativas por adelantado.
   HU11  | 2  |    La persona que viaja en una línea y tiene que hacer un transbordo desea saber si ha surgido alguna incidencia no prevista en la otra línea para ver alternativas.
   HU12  | 3  |    La operadora de transporte, ante incidencias planificadas que pueden afectar determinados servicios, quiere anticiparse ofreciendo información, ofreciendo atención a los usuarios y proponiendo servicios alternativos de transporte.
-    HU13 |  3  |    Una aplicación de terceros calcula en tiempo real la mejor ruta para un viaje en función de los tiempos de llegada a parada del autobús históricos para las distintas opciones que hay. Un planificador de ruta con hora de salida distinta a la actual.
-  HU14 |  3  |    Los sindicatos quieren saber cuáles han sido efectivamente las frecuencias de los servicios mínimos cuando se ha producido una huelga.
-  HU15 |  3  |    Teceras partes quieren saber en qué líneas y en qué paradas se incumple más la frecuencia prevista para realizar anuncios de servicios de transporte alternativos.
+HU13 |  3  |    Una aplicación de terceros calcula en tiempo real la mejor ruta para un viaje en función de los tiempos de llegada a parada del autobús históricos para las distintas opciones que hay. Un planificador de ruta con hora de salida distinta a la actual.
+HU14 |  3  |  Los sindicatos quieren saber cuáles han sido efectivamente las frecuencias de los servicios mínimos cuando se ha producido una huelga.
+  HU15 |  3  |  Terceras partes quieren saber en qué líneas y en qué paradas se incumple más la frecuencia prevista para realizar anuncios de servicios de transporte alternativos.
 
