@@ -6,7 +6,7 @@ con una infraestructura propia donde alojarla, carriles por donde circular; el t
 rápido pero no llega a todas partes; el metro, tranvía o cercanías, tampoco.
 
 Por tanto Las líneas de autobús tienen además la capacidad de adaptarse a los usos y
-necesidades colectivas de lxs usuarios de forma más rápida que el metro o el tren ya que
+necesidades colectivas de los usuarios de forma más rápida que el metro o el tren ya que
 solo ha de contar con una vía asfaltada para hacerlo en condiciones mínimas.  En Madrid,
 por ejemplo, la red de metro cuenta con [287 kilómetros y 238 estaciones](https://www.crtm.es/tu-transporte-publico/metro.aspx) mientras que
 los autobuses cuentan con [3562 kilómetros y 10.172 paradas](https://www.crtm.es/tu-transporte-publico/autobuses-emt.aspx).
