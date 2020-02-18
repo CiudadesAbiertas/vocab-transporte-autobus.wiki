@@ -8,8 +8,8 @@ rápido pero no llega a todas partes; el metro, tranvía o cercanías, tampoco.
 Por tanto Las líneas de autobús tienen además la capacidad de adaptarse a los usos y
 necesidades colectivas de lxs usuarios de forma más rápida que el metro o el tren ya que
 solo ha de contar con una vía asfaltada para hacerlo en condiciones mínimas.  En Madrid,
-por ejemplo, la red de metro cuenta con 287 kilómetros y 238 estaciones[fn:2] mientras que
-los autobuses cuentan con 3562 kilómetros y 10.172 paradas[fn:1].
+por ejemplo, la red de metro cuenta con [287 kilómetros y 238 estaciones](https://www.crtm.es/tu-transporte-publico/metro.aspx) mientras que
+los autobuses cuentan con [3562 kilómetros y 10.172 paradas](https://www.crtm.es/tu-transporte-publico/autobuses-emt.aspx).
 
 Al contrario que otros medios de transporte subterráneo o con paradas más acotadas y
 dentro de un sistema de transportes propio, las paradas de autobuses urbanos se encuentran
