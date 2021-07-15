@@ -1,6 +1,8 @@
 Preguntas de Competencia / Competency Questions
 ====
+----------------------
 | Question ID | Question                                                                                                                                                                                                | Question                                                                                                                                                                 | User Story         |
+|---|--|--|---|
 | CQ1         | ¿Cuáles son las paradas más cercanas a esta localización para esta línea de autobús en dirección a cabecera de línea?                                                                                   | What are the closest stops to a certain location for a certain line route?                                                                                               | HU1                |
 | CQ2         | ¿Cuál es el tiempo de llegada a parada para el próximo autobús de una línea en esta parada?                                                                                                             | What is the arrival time at a certain stop for the next bus of a certain line?                                                                                           | HU1                |
 | CQ3         | Cuáles son las paradas más cercanas a esta localización, sin importar la línea o el sentido                                                                                                             | What are the closest stops to a certain location, regardless of the line or direction?                                                                                   | HU1, HU2, HU5, HU6 |
