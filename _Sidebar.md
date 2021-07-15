@@ -11,7 +11,7 @@
 * [Historias de Usuario](https://github.com/CiudadesAbiertas/vocab-autobus/wiki/Historias-de-Usuario)
 
 ### Requisitos
-* [Preguntas de Competencia](https://github.com/CiudadesAbiertas/vocab-autobus/wiki/Preguntas-de-Competencia)
+* [Preguntas de Competencia/Competency Questions](https://github.com/CiudadesAbiertas/vocab-autobus/wiki/Preguntas-de-Competencia)
 
 ***
 ## Implementación
